@@ -30,7 +30,7 @@ var websocketTestHTML []byte
 
 // Version and build information
 const (
-	WebSocketClientVersion = "0.65.3"
+	WebSocketClientVersion = "0.66.0"
 	WebSocketClientBuild   = "production"
 )
 
